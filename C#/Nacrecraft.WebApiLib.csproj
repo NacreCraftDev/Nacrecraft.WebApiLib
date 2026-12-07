@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Nacrecraft.WebApiLib</RootNamespace>
+    <PackageId>Nacrecraft.WebApiLib</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>NacreCraftDev</Authors>
+    <Description>Official NacreCraft Web API client for .NET.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/NacreCraftDev/Nacrecraft.WebApiLib</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+</Project>

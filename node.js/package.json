@@ -1,0 +1,26 @@
+{
+  "name": "nacrecraft-webapi",
+  "version": "0.1.0",
+  "description": "Official NacreCraft Web API client for Node.js",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "keywords": [
+    "nacrecraft",
+    "webapi",
+    "minecraft"
+  ],
+  "homepage": "https://github.com/NacreCraftDev/Nacrecraft.WebApiLib",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NacreCraftDev/Nacrecraft.WebApiLib.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

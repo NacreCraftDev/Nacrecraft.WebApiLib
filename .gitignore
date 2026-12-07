@@ -1,0 +1,18 @@
+# build outputs
+bin/
+obj/
+target/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+
+# node
+node_modules/
+
+# packaging
+*.zip
+*.nupkg
